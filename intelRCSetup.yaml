@@ -1,0 +1,694 @@
+processor_configuration:
+    per_socket_confiugration:
+        cpu_socket_0_configuration:
+            cores_enabled: 0
+            iot_cfg_cbo_bitmap_(hex): 0
+    processor_socket: socket 0
+    processor_id: 000406f1*
+    processor_frequency: 2.400GHz
+    processor_mat_ratio:18H
+    processor_min_ratio:0ch
+    microcode_revision:0B0000378
+    L1_cahche_ram 896KB
+    l2_chache_ram: 3584kb
+    l3_chace_ram: 35840KB
+    processor_0_version: Inte(R) Xeon(R) CPU E5-2680 v4 @ 2.400GHz
+    
+    hyper_threading [all]: enable
+    check cpu bist result: Disabled
+    monitor/mwait: Disabled
+    execute disable bit: enable
+    enable intel txt support: disable 
+    vmx: enable
+    enable smx: disable
+    lock chipset: enable
+    msr_lock_control: enable
+    ppin cotrol: unlock/disable
+    debug interface: disable
+    hardware prefetcher: enable
+    adjacent cache prefetch: enable
+    dcu streamer prefetcher: enable
+    dcu ip prefetcher: enable
+    dcu_mode: 32DB 8 Way without ecc
+    direct cache access (DCA): Auto
+    DCA prefetch delay: 32
+    x2apic: enable
+    x3apic_opt_out flag: disable
+    aes-ni: enable
+    down stream peci: enable
+    iio_llc_ways [19:0] (Hex): 0
+    qlru config [64:32] (hex): 0
+    qlru config [31:0] (hex): 0
+    smm save state: enable
+    targeted_smi: Disabled
+
+
+
+advanced_power_managemnent_cofiguration:
+    power technology: custom
+    config tdp: disable
+    iotg setting: dissable
+    uncore clr freq ovrd: auto
+    cpu p state control: 
+        eist (p-states): enable
+        turbo_mode: enable
+        p-state coordination: hw_all
+        spd: disable
+        pl2_safety_net_enable: enable
+        boot performace mode: max performance
+    cpu hwpm state control: 
+        enable_cpu_hwpm: disable
+        enable cpu autonomous cstate: disable
+    cpu_c_state_control:
+        c2c3tt: 0
+        packcage c state limi: c6(retention) state
+        cpu c3 report: disable 
+        cpu c6 report: enable
+    cpu_t_state_control:
+        acpi t-states: enable
+    cpu-advanced pm tuning: 
+        energe perf bias: 
+            energy perfomrance tuning: enable
+            energy performace bias setting: balanced performace
+            power/performace switch: Enabled
+            workload configuration: balanced
+            averaging time window: 23
+            p0 totaltimethreshold low: 35
+            p0 totaltimethreshold high: 58
+    socket rapl config:
+        fast_rapt_nstrike_pl2_duty_cycle: 64
+        trubo pwr limit loc: disable 
+        long pwr limit ovrd: enable
+        log dur pwr limit : 0
+        long dur time window: 1
+        pkg clmp lim1: below p1
+        short dur pwr limit en: enable
+        short dur pwr limit: 0
+        pkg clmp lim2: below p1
+
+    dram_rapl_configuration:
+        dramrapl baseline: dram rafl mode 1
+        override bw_limit_tf: 1 
+        dram rapl extended range: enable
+
+
+common_refcode_configuration:
+    mmcfg_base: 2G
+    mmiohbase: 56T
+    mmio high size: 256G
+    isoc mode: auto 
+    meseg mode: auto
+    numa: Disabled
+
+qpi_configuration:
+    qpi general configuration:
+        qpi_status: 
+            number of cpu: 1
+            number of iio: 1
+            current qpi link speed: slow
+            current qpi link frequency: unknown GT/s
+            qpi global mmio low base / limit : 90000000 / fbffffff
+            qpi lobal mmio high base /limit: 00000000000 / 000ffff...
+            qpi pci-e configuration base / siz: 80000000 / 10000000
+        degrade precedence: topology predcedence
+        link frequency select: auto 
+        link l0p enable: enable 
+        link l1p enable: enable
+        legacy vga socket: 0
+        mmio p2p disable: no_snoop
+        e2e parity enable: disable
+        cod enable: auto
+        early snoop: auto
+        home dir snoop with ivt- style 0sb: auto
+        qpi debug print level: all
+    qpi per socket configuration:
+        cpu 0:
+            bus resources allocation ratio: 1 
+            io resources allocation ratio: 1
+            mmiol resources allocation ratio: 1
+            iio disable : no
+            
+memory_configuration:
+    enforce pdr: disable
+    ppr type: ppr disable
+    ppr error ingection test: disable
+    memory frequency: auto
+    mrc promote wrnings: Enabled
+    promot warning: enable
+    halt on mem training error: enabled 
+
+    multi threaded mrc: auto
+    ecc support: enable 
+    enforce timeout: auto
+    enhanced log parsing: Disabled
+    bssa module loader: auto
+    backside rmt: auto
+    rank multiplication: auto
+    lrdimm module delay: auto
+    memtest: disable
+    memtestloops: 1
+
+    dram maintenance test : auto
+    dram maintenance test direction: up direction
+    dram maintenance test inversion: disabled
+    dram maintenance test repetitions: 3
+    dram maintenance test interation 0: 1
+    dram maintenance test swizzle enabling: auto
+    dram maintenance test refresh enabling: enabled
+    memory type : udimms and rdimms
+    cecc wa ch mask: 10
+    rank margin tool: auto
+    rmt pattern length : 32767
+    cmd patter length: 1
+
+    per git margin: auto
+    training result offset config: auto
+    attempt fast boot: disabled
+
+    attempt fast cold boot: auto
+    memtest on fast boot : auto
+    rmt on cold fast boot: auto
+    bdat: disabled
+    data scrambling: auto
+    allow sbe druing training: auto
+    wr crc feature control: auto
+    platform type input for spd page s : auto
+    cecc wa control: auto
+    cap err flom feature control: auto
+    scramblicng seed low: 41003
+    scrambling seed high: 54165
+    enable adr:  disabled
+    mc bgf threashold: 0
+    dll reset test : 0
+
+    mc odt mode: auto
+    opp read during wmm: auto
+    normal operation duration: 1024
+
+    number of sparing transaction: 4
+
+    psmi support: disabled 
+    c/a parity enable: auto
+    smb clock freqeucy: auto
+    memory topology: 
+        socket0.ch0.dimm0: 2400MT/s Hynix DRx8 8GB RDIMM
+        socket0.ch1.dimm0: 2400MT/s Samsung DRx8 8GB RDIMM
+        socket0.ch2.dimm0: 2400MT/s Hynix DRx8 8GB RDIMM
+        socket0.ch3.dimm0: 2400MT/s Samsung DRx8 8GB RDIMM
+    memory thermal: 
+        set throtting mode: cltt
+        oltt peak bw %: 50
+        phase shedding: auto
+        memory power saving mode: auto
+        memory power savings advanced options:
+            ck in sr: auto
+        mdll off : auto
+        memhot htrotting mode: input-only
+        mem electrical throtting: disabled
+
+    memory timing & voltaeg override:
+        dimm profile: disabled
+        memory frequency : auto
+
+    memory map:
+        socker interleave below 4GB: disable
+        channel interleaving : auto
+        rank interleaving: auto
+        iot memory buffer reservation: 0
+        a7 mode : enable
+    memory ras configuration:
+        ras mode: disable
+        lockstep x4 dimms: auto 
+        memory rank sparing: disabled
+        correctable error threshold : 32767
+        leaky bucket low bit: 40
+        leaky bucket high bit: 41
+        dram naintenance: auto 
+        patrol scrub: enable
+        patrol scrub interval: 24
+        demand scrub: enable
+        device tagging: disable
+        handlie hard error detection: disable
+        memory power management: disable 
+    dimm rank enable mask : disabled
+
+
+iio_configuration:
+    iio_configuration:
+        iio pcie link on phase: post chipset interation
+        pcie train by bios : yes
+        pcie hot plug: disable
+        pcie acpi hot plug: disable
+        ev dfx features: disable
+        
+        iio0 configuration: 
+            iou2 (iio pcie port 1) : x4x4
+            iou0 (iio pcie port 2) : auto
+            iou1 (iio pcie port 3) : auto
+            no pcie port active eco : pcu squelch exit ig....
+            socket 0 pciedo0f0 - port 0/dmi: 
+                link speed : auto
+                override max link width: auto
+                pci-e port deemphasis: -6.0 dB
+                pci-e port link status: linked as x4
+                pci-e port link max: max width x4
+                pci-e port link speed: gen2 (5.0 GT/s)
+                pci-e aspm: disable
+                fatal err over: disable
+                non fatal err over: disable
+                corr err over: disable
+                l0s support : disable
+
+            socket 0 pciedo1f0 - port 1A: 
+                pci-e port: auto
+                hot plyb capable : disable
+                extra bus reserved: 0
+                reserved memory: 10
+                reserved memory alighnment: 1
+                preftchable memory: 10
+                prefetchable memory alignment: 1
+                reserved i/o: 0
+                pci-e port link: enable
+                link speed: auto
+                override max link width: auto
+                pci-e port deemphasis: -6.0 dB
+                pci-e port link status: link did not train
+                pci-e port link max: max width x4
+                pci-e port link speed: link did not train
+                pci-e aspm: disable
+                fatal err over: disable
+                non fatal err over: disable
+                corr err over: disable
+                l0s support : disable
+                pm acpi mode: disable
+                gen3 eq mode: auto
+                gen3 spec mode: auto
+                gen3 phase2 mode: hardware adaptive
+                gen3 dn tx preset : auto
+                gen3 dn rx preset hint : auto
+                gen3 up tx preset : auto
+                hide port? : no
+                pcie ecrc: auto
+
+            socket 0 pciedo1f1 - port 1B: 
+                pci-e port: auto
+                hot plyb capable : disable
+                extra bus reserved: 0
+                reserved memory: 10
+                reserved memory alighnment: 1
+                preftchable memory: 10
+                prefetchable memory alignment: 1
+                reserved i/o: 0
+                pci-e port link: enable
+                link speed: auto
+                override max link width: auto
+                pci-e port deemphasis: -6.0 dB
+                pci-e port link status: linked as x4
+                pci-e port link max: max width x4
+                pci-e port link speed: gen3 (8.0 GT/s)
+                pci-e aspm: disable
+                fatal err over: disable
+                non fatal err over: disable
+                corr err over: disable
+                l0s support : disable
+                pm acpi mode: disable
+                gen3 eq mode: auto
+                gen3 spec mode: auto
+                gen3 phase2 mode: hardware adaptive
+                gen3 dn tx preset : auto
+                gen3 dn rx preset hint : auto
+                gen3 up tx preset : auto
+                hide port? : no
+                pcie ecrc: auto
+
+            socket 0 pciedo2f0 - port 2A: 
+                pci-e port: auto
+                hot plyb capable : disable
+                extra bus reserved: 0
+                reserved memory: 10
+                reserved memory alighnment: 1
+                preftchable memory: 10
+                prefetchable memory alignment: 1
+                reserved i/o: 0
+                pci-e port link: enable
+                link speed: auto
+                override max link width: auto
+                pci-e port deemphasis: -6.0 dB
+                pci-e port link status: link did not train
+                pci-e port link max: max width x16
+                pci-e port link speed: link did not train
+                pci-e aspm: disable
+                fatal err over: disable
+                non fatal err over: disable
+                corr err over: disable
+                l0s support : disable
+                pm acpi mode: disable
+                gen3 eq mode: auto
+                gen3 spec mode: auto
+                gen3 phase2 mode: hardware adaptive
+                gen3 dn tx preset : auto
+                gen3 dn rx preset hint : auto
+                gen3 up tx preset : auto
+                hide port? : no
+                pcie ecrc: auto
+
+            socket 0 pciedo3f0 - port 3A: 
+                pci-e port: auto
+                hot plyb capable : disable
+                extra bus reserved: 0
+                reserved memory: 10
+                reserved memory alighnment: 1
+                preftchable memory: 10
+                prefetchable memory alignment: 1
+                reserved i/o: 0
+                pci-e port link: enable
+                link speed: auto
+                override max link width: auto
+                pci-e port deemphasis: -6.0 dB
+                pci-e port link status: linked as x16
+                pci-e port link max: max width x16
+                pci-e port link speed: gen 3 (8.0 GT/s)
+                pci-e aspm: disable
+                fatal err over: disable
+                non fatal err over: disable
+                corr err over: disable
+                l0s support : disable
+                pm acpi mode: disable
+                gen3 eq mode: auto
+                gen3 spec mode: auto
+                gen3 phase2 mode: hardware adaptive
+                gen3 dn tx preset : auto
+                gen3 dn rx preset hint : auto
+                gen3 up tx preset : auto
+                non-transparent bridge pcie port D : auto
+                eable ntb bars: enabled
+                enable split bars: enabled
+                primary bar 23 size: 22
+                privaty bar 4 size: 20
+                privary bar 5 size: 20
+                secondary bar 23 size: 20
+                secondary bar 4 size: 20
+                secondary bar 5 size: 20
+                crosslink control override: auto
+                hide port? : no
+                pcie ecrc: auto
+            iou0 non posted prefetch: disable
+            iou1 non posted prefetch: disable
+            iou2 non posted prefetch: disable
+            
+        ioat configuraiton: 
+            enable ioat: disable
+            no snoop: disable
+            disable tph: enable
+            relaxed ordering: disable
+            apply bdx cbdma eco: no
+
+        iio general configuration:
+            iio ioapic: enable
+        intel vt for directed i/o (vt-d): 
+            VTd azalea vcp optimizations: disable
+            intel vt for idrected i/o (vt-d): enable
+            acs control: enable
+            interrupt remapping: enable
+            coherency support ( non-isoch) : enable
+            coherency support (isoch): enable
+    
+    pci_express_global_options:
+        tx eq wa : enable
+        dmi vc1 control: enable
+        dmi vcp control: enable
+        dmi vcm control: enable
+        vc0 no-snoop configuration: disable
+        gen3 phase3 loop count : 16
+        skip halt on dmi degradation: disable
+        power down unused ports: yes
+        sld wa revision: auto
+        rx clock wa: disable
+        pci-e aspm (global): disable
+        pcie stop & scream support : disable
+        snoop response hold off: 6
+
+pch_configuration:
+    onboard lan: enabled
+    onboard azalia : auto
+    pch devices: 
+        board capability: deepsx
+        deepsx power policies: disabled
+        gp27 wake from deepsx: disabled
+        smbus device: enabled
+        pch server error reporting mode (S : disabled
+        pch display: enabled
+        serial irq mode: quiet
+        external ssc enable - ck420: disabled
+        restore ac after power loss : power off
+        pch crid : disabled
+    pci express configuration:
+        pci-e aspm support (global): disable
+        pcie clock gating : enabled
+        pch dmi aspm: enabled
+        dmi link extended synch control: disabled
+        stop and scream: disabled
+        expanded spi tpm transaction length: enabled
+        subtractive decode: disabled
+        pci express root port 1:
+            pci express root part 1 : enabled
+            pch-pcie aspm : disable aspm
+            l1 substates: l1.1 & l1.2
+            pme sci : disabled
+            hot plug: disabled
+            pcie speed: auto
+            pme interrupt: disabled
+            extra bus reserved: 0
+            reserved memory: 10
+            prefetchable memory: 10
+            reserved i/o: 0
+        pci express root port 2:
+            pci express root part 2 : enabled
+            pch-pcie aspm : disable aspm
+            l1 substates: l1.1 & l1.2
+            pme sci : disabled
+            hot plug: disabled
+            pcie speed: auto
+            pme interrupt: disabled
+            msi: enabled
+            extra bus reserved: 0
+            reserved memory: 10
+            prefetchable memory: 10
+            reserved i/o: 0
+        pci express root port 3:
+            pci express root part 3 : enabled
+            pch-pcie aspm : disable aspm
+            l1 substates: l1.1 & l1.2
+            pme sci : disabled
+            hot plug: disabled
+            pcie speed: auto
+            pme interrupt: disabled
+            msi: enabled
+            extra bus reserved: 0
+            reserved memory: 10
+            prefetchable memory: 10
+            reserved i/o: 0
+        pci express root port 4:
+            pci express root part 4 : enabled
+            pch-pcie aspm : disable aspm
+            l1 substates: l1.1 & l1.2
+            pme sci : disabled
+            hot plug: disabled
+            pcie speed: auto
+            pme interrupt: disabled
+            msi: enabled
+            extra bus reserved: 0
+            reserved memory: 10
+            prefetchable memory: 10
+            reserved i/o: 0
+        pci express root port 5:
+            pci express root part 5 : enabled
+            pch-pcie aspm : disable aspm
+            l1 substates: l1.1 & l1.2
+            pme sci : disabled
+            hot plug: disabled
+            pcie speed: auto
+            pme interrupt: disabled
+            msi: enabled
+            extra bus reserved: 0
+            reserved memory: 10
+            prefetchable memory: 10
+            reserved i/o: 0
+        pci express root port 6:
+            pci express root part 6 : enabled
+            pch-pcie aspm : disable aspm
+            l1 substates: l1.1 & l1.2
+            pme sci : disabled
+            hot plug: disabled
+            pcie speed: auto
+            pme interrupt: disabled
+            msi: enabled
+            extra bus reserved: 0
+            reserved memory: 10
+            prefetchable memory: 10
+            reserved i/o: 0
+
+        pci express root port 7:
+            pci express root part 7 : enabled
+            pch-pcie aspm : disable aspm
+            l1 substates: l1.1 & l1.2
+            pme sci : disabled
+            hot plug: disabled
+            pcie speed: auto
+            pme interrupt: disabled
+            msi: enabled
+            extra bus reserved: 0
+            reserved memory: 10
+            prefetchable memory: 10
+            reserved i/o: 0
+
+        pci express root port 8:
+            pci express root part 8 : enabled
+            pch-pcie aspm : disable aspm
+            l1 substates: l1.1 & l1.2
+            pme sci : disabled
+            hot plug: disabled
+            pcie speed: auto
+            pme interrupt: disabled
+            msi: enabled
+            extra bus reserved: 0
+            reserved memory: 10
+            prefetchable memory: 10
+            reserved i/o: 0
+
+    pch sata configuration:
+        sata controller: enabled
+        configure sata as : ahci
+        sata test mode: disabled
+        sata mode optinos: 
+            sata let locate: enabled
+        sata ahci lpm : enabled
+        sata ahci alpm: enabled
+
+        sata port 0: not installed
+        software preserve: unknown
+        port 0: enabled
+        hot plug: disabled
+        configure as esata: disabled
+        configured as esata : hot plug supported
+        spin up device: disabled
+        sata device type : hard disk drive
+        
+        sata port 1 : not installed
+        software preserve: unknown
+        port 1: enabled
+        hot plug: disabled
+        configure as esata: disabled
+        configured as esata : hot plug supported
+        spin up device: disabled
+        sata device type : hard disk drive
+
+        sata port 2 : not installed
+        software preserve: unknown
+        port 2: enabled
+        hot plug: disabled
+        configure as esata: disabled
+        configured as esata : hot plug supported
+        spin up device: disabled
+        sata device type : hard disk drive
+
+        sata port 3 : not installed
+        software preserve: unknown
+        port 3: enabled
+        hot plug: disabled
+        configure as esata: disabled
+        configured as esata : hot plug supported
+        spin up device: disabled
+        sata device type : hard disk drive
+
+        sata port 4 : not installed
+        software preserve: unknown
+        port 4: enabled
+        hot plug: disabled
+        configure as esata: disabled
+        configured as esata : hot plug supported
+        spin up device: disabled
+        sata device type : hard disk drive
+
+        sata port 5 : not installed
+        software preserve: unknown
+        port 5: enabled
+        hot plug: disabled
+        configure as esata: disabled
+        configured as esata : hot plug supported
+        spin up device: disabled
+        sata device type : hard disk drive
+
+
+    usb configuration:
+        usb precondition: disabled
+        xhci mode: auto 
+        trunk clock gating (btcg) : enabled
+        usb ports per-port disable control: disabled
+        xhci idle l1: enabled
+        usb xhci s755 wa: enabled
+    
+    security configuration:
+        gpio lockdown: disabled
+        rtc lock: enabled
+        btos lock: disabled
+        host flash lock-down: disabled
+        Gbe Flash lock-down: enabled
+
+
+    azalia configuration:
+        azalia docking support enable: disabled
+        azalia pme enable: disabled
+
+    platform thermal configuration: 
+        pch thermal device: disabled
+        alert enable lock: disabled
+
+
+miscellaneous_configuration:
+    fan pwm offset: 0 
+    pcie max read request size: 4096B
+    pcie lantency tolerance reporting : enable
+    pci minimum secondary bus number: 1
+    pcie extended tag enable: enable
+    pcie atomicop requst support : disable 
+    breakpoint type: None
+    bios guard: disabled
+    bios guard anti-flash hearout: disabled
+    serial debug message level: maximum
+    trace messages: disabled
+    training messages: disabled
+    rc promote warning: enabled
+    rc promote mrc warnings: enabled
+    active video : offboard device
+    target vga from cpu or from pch: from pch
+    rtc wake system from s5 : disable
+
+server_me_debug_configuration:
+    server me general configuration:
+        me initialization complete timeout : 2
+
+        custom hpet timer for sps heci wai : 1
+
+        overrice icc clock enabled: 
+            overrice icc clcokc enables: disabled
+            icc/oc watchdog timer : disabled
+            icc unused clocks : enabled
+            icc locks after eop : default
+            icc profile: 0
+            icc pll shutdown: enalbed
+
+            icc clocking library: n/a
+
+    nm configuration:
+        cores disable override: disabled
+        cores to disable : 0
+        power measurement override: disabled
+        power measurement : disabled
+        hardware change override : disabled
+        hardware changed: no
+
+reserver_memory:
+    reverse memory range : disabled
+    start address: 100000
+    reserve tagec memory : disable

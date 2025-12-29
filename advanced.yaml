@@ -1,0 +1,164 @@
+advanced_tab:
+
+  trusted_computing:
+    configuration:
+      security_device_support: "Enabled"
+      security_device_status: "No Security Device Found"
+
+  acpi_settings:
+    enable_acpi_auto_configuration: "Enabled"
+
+  nct5532d_ssio_configuration:
+    super_io_chip: "NCT5532D"
+
+    serial_port_1_configuration:
+      serial_port: "Enabled"
+      device_settings:
+        io_address: "3F8h"
+        irq: 4
+      change_settings: "Auto"
+
+  hardware_monitor:
+    pc_health_status:
+      cpu_1_temperature_celsius: 25
+      cpu_fan_1_speed_rpm: 3050
+
+  smart_fan_function:
+    smart_fan_1_mode: "Automatic Mode"
+    temperatures_celsius:
+      level_1: 30
+      level_2: 40
+      level_3: 50
+      level_4: 60
+      critical: 60
+    pwm_levels:
+      level_1: 150
+      level_2: 170
+      level_3: 200
+      level_4: 255
+    fan_work_mode_with_critical: "Full Mode"
+    temperature_tolerance: 0
+
+  serial_port_console_redirection:
+    com_port: "COM0"
+    console_redirection: "Disabled"
+
+    legacy_console_redirection:
+        legacy_serial_redirection_port: "COM0"
+
+    console_redirection: "Enabled"
+    console_redirection_settings:
+      out_of_band_mgmt_port: "COM0"
+      terminal_type: "VT-UTF8"
+      bits_per_second: 115200
+      flow_control: "None"
+      data_bits: 8
+      parity: "None"
+      stop_bits: 1
+
+  realtek_pcie_gbe_family_controller_(22:36:4D:09:44:2B):
+    driver_information:
+      driver_name: "Realtek UEFI UNDI Driver"
+      driver_version: "2.053"
+      driver_release_date: "2020-03-12"
+
+    device_information:
+      device_name: "Realtek PCIe GBE Family Controller"
+      pci_slot: "05:00:00"
+      mac_address: "22:36:4D:09:44:2B"
+
+    patent_information: >
+      This product is covered by one or more US patents including
+      US6,570,884 and US6,115,776.
+
+  pci_subsystem_settings:
+    pci_latency_timer: "32 PCI Bus Clocks"
+    pci_x_latency_timer: "64 PCI Bus Clocks"
+    vga_palette_snoop: "Disabled"
+    perr_generation: "Disabled"
+    serr_generation: "Disabled"
+    above_4g_decoding: "Enalbed"
+    resize_bar_support: "Disabled"
+    sriov_support: "Disabled"
+    bme_dma_mitigation: "Disabled"
+
+    pci_express_settings:
+      device_register_settings:
+        relaxed_ordering: "Disabled"
+        extended_tag: "Disabled"
+        no_snoop: "Enabled"
+        maximum_payload: "Auto"
+
+      link_register_settings:
+        extended_sync: "Disabled"
+        link_training_retry: 5
+        link_training_timeout_us: 1000
+        restore_pcie_registers: "Disabled"
+        warning: "Enabling ASPM may cause some PCI-E devices to fail"
+
+    pci_express_gen2_settings:
+      device_register_settings:
+        completion_timeout: "Default"
+        ari_forwarding: "Disabled"
+        atomic_op_requester_enable: "Disabled"
+        atomic_op_egress_blocking: "Disabled"
+        id0_request_enable: "Disabled"
+        id0_completion_enable: "Disabled"
+        ltr_mechanism_enable: "Disabled"
+        end_to_end_tlp_prefix_blocking: "Disabled"
+
+      link_register_settings:
+        clock_power_management: "Disabled"
+        compliance_sos: "Disabled"
+        hardware_autonomous_width: "Enabled"
+        hardware_autonomous_speed: "Enabled"
+
+  network_stack_configuration:
+    network_stack: "Enabled"
+    ipv4 pxe support : enabled
+    ipv6 pxe support: enabled
+    pxe boot wait time: 0
+    media detect count: 1
+    lan_wake_up_control: "Enabled"
+
+  csm_configuration:
+    csm_support: "Enabled"
+    csm16_module_version: "07.79"
+    gate_a20_active: "Upon Request"
+    option_rom_messages: "Force BIOS"
+    boot_option_filter: "UEFI and Legacy"
+
+    option_rom_execution:
+      network: "Do not launch"
+      storage: "Legacy"
+      video: "Legacy"
+      other_pci_devices: "UEFI"
+
+  nvme_configuration:
+    nvme_controllers:
+      - bus: 2
+        device: 0
+        function: 0
+        model: "KBG40ZNV512G KIOXIA"
+        size_gb: 512.1
+
+  usb_configuration:
+    usb_module_version: 18
+    controllers:
+      ehci: 2
+      xhci: 2
+    devices:
+      keyboards: 2
+      mouse: 1
+      hubs: 2
+
+    legacy_usb_support: "Enabled"
+    xhci_hand_off: "Enabled"
+    ehci_hand_off: "Disabled"
+    usb_mass_storage_driver_support: "Enabled"
+    port_60_64_emulation: "Enabled"
+
+    hardware_delays_and_timeouts:
+      usb_transfer_timeout_sec: 20
+      device_reset_timeout_sec: 20
+      device_power_up_delay: "Auto"
